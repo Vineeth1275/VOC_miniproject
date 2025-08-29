@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Editkaro.in Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>✨ Editkaro.in Portfolio ✨</h1>
+    <p>Creative Social Media Marketing & Professional Video Editing</p>
+
+    <div class="container">
+      <!-- FILTER BUTTONS -->
+      <div class="filter-buttons">
+        <button class="active" onclick="filterVideos('all')">All</button>
+        <button onclick="filterVideos('short')">Short-form</button>
+        <button onclick="filterVideos('long')">Long-form</button>
+        <button onclick="filterVideos('gaming')">Gaming</button>
+        <button onclick="filterVideos('football')">Football</button>
+        <button onclick="filterVideos('ecom')">E-commerce Ads</button>
+        <button onclick="filterVideos('docu')">Documentary</button>
+        <button onclick="filterVideos('color')">Color Grading</button>
+        <button onclick="filterVideos('anime')">Anime</button>
+        <button onclick="filterVideos('ads')">Ads</button>
+      </div>
+
+      <!-- VIDEO GRID -->
+      <div class="video-grid">
+        <!-- Example Video Cards -->
+        <div class="video-card short">
+          <div class="video-thumb" onclick="openLightbox('videos/video1.mp4', true)">
+            <img src="thumb/thumb1.png" alt="Short-form Video" />
+          </div>
+
+          <div class="video-info">Short-form Video</div>
+        </div>
+
+        <div class="video-card long">
+          <div class="video-thumb" onclick="openLightbox('videos/video2.mp4', true)">
+            <img src="thumb/thumb2.png" alt="long-form Video" />
+          </div>
+          <div class="video-info">Long-form Video</div>
+        </div>
+
+        <div class="video-card gaming">
+          <div class="video-thumb" onclick="openLightbox('videos/video3.mp4', true)">
+            <img src="thumb/thumb3.png" alt="long-form Video" />
+          </div>
+          <div class="video-info">Gaming Video</div>
+        </div>
+
+        <div class="video-card football">
+           <div class="video-thumb" onclick="openLightbox('videos/video4.mp4', true)">
+            <img src="thumb/thumb4.png" alt="long-form Video" />
+          </div>
+          <div class="video-info">Football Edit</div>
+        </div>
+
+        <div class="video-card ecom">
+           <div class="video-thumb" onclick="openLightbox('videos/video5.mp4', true)">
+            <img src="thumb/thumb5.png" alt="long-form Video" />
+          </div>
+          <div class="video-info">E-commerce Ad</div>
+        </div>
+
+        <div class="video-card docu">
+           <div class="video-thumb" onclick="openLightbox('videos/video6.mp4', true)">
+            <img src="thumb/thumb6.png" alt="long-form Video" />
+          </div>
+          <div class="video-info">Documentary Style</div>
+        </div>
+
+        <div class="video-card color">
+           <div class="video-thumb" onclick="openLightbox('videos/video7.mp4', true)">
+            <img src="thumb/thumb7.png" alt="long-form Video" />
+          </div>
+          <div class="video-info">Color Grading</div>
+        </div>
+
+        <div class="video-card anime">
+           <div class="video-thumb" onclick="openLightbox('videos/video8.mp4', true)">
+            <img src="thumb/thumb8.png" alt="long-form Video" />
+          </div>
+          <div class="video-info">Anime Video</div>
+        </div>
+
+        <div class="video-card ads">
+           <div class="video-thumb" onclick="openLightbox('videos/video9.mp4', true)">
+            <img src="thumb/thumb9.png" alt="long-form Video" />
+          </div>
+          <div class="video-info">Ads</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+      <span onclick="closeLightbox()">&times;</span>
+      <iframe
+        id="lightbox-video"
+        src=""
+        frameborder="0"
+        allow="autoplay; fullscreen"
+        allowfullscreen
+      ></iframe>
+    </div>
+
+    <!-- ===== ABOUT SECTION ===== -->
+<section id="about" style="padding:60px 20px; text-align:center; background:rgba(0,0,0,0.6); margin-top:50px; border-radius:12px;">
+  <h2>About Editkaro</h2>
+  <p style="max-width:800px; margin:auto; font-size:1.1rem; line-height:1.6;">
+    Editkaro.in is a creative social media marketing and professional video editing agency. 
+    We specialize in short-form, long-form, gaming edits, football highlights, e-commerce ads, documentaries, 
+    anime edits, and color grading. Our mission is to transform raw footage into high-quality content that engages 
+    audiences and drives results for brands and creators worldwide.
+  </p>
+</section>
+
+<!-- ===== FAQ SECTION ===== -->
+<section id="faqs" style="padding:60px 20px; margin-top:50px;">
+  <h2 style="text-align:center;">Frequently Asked Questions</h2>
+  <div class="faq-container" style="max-width:800px; margin:auto;">
+
+    <div class="faq-item">
+      <button class="faq-question">What services does Editkaro provide? <span>+</span></button>
+      <div class="faq-answer">
+        <p>We provide video editing, social media marketing, ad creation, color grading, and more tailored for brands and creators.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">How can I send my footage? <span>+</span></button>
+      <div class="faq-answer">
+        <p>You can send your raw footage via Google Drive, Dropbox, or WeTransfer. We’ll handle the rest!</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">Do you edit gaming and anime videos? <span>+</span></button>
+      <div class="faq-answer">
+        <p>Yes! We have editors specialized in gaming montages and anime-style edits.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">How do I contact Editkaro? <span>+</span></button>
+      <div class="faq-answer">
+        <p>You can reach us through our Contact Form below or email us directly at <b>support@editkaro.in</b>.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== CONTACT SECTION ===== -->
+<section id="contact" style="padding:60px 20px; background:rgba(255,255,255,0.1); border-radius:12px; margin-top:50px;">
+  <h2 style="text-align:center;">Contact Us</h2>
+  <form style="max-width:600px; margin:30px auto; display:flex; flex-direction:column; gap:15px;">
+    <input type="text" placeholder="Your Name" required style="padding:12px; border:none; border-radius:8px;">
+    <input type="email" placeholder="Your Email" required style="padding:12px; border:none; border-radius:8px;">
+    <textarea rows="5" placeholder="Your Message" required style="padding:12px; border:none; border-radius:8px;"></textarea>
+    <button type="submit" style="padding:12px; background:#e50914; color:white; border:none; border-radius:8px; cursor:pointer; font-size:1rem;">
+      Send Message
+    </button>
+  </form>
+</section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
